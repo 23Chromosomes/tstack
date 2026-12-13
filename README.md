@@ -33,7 +33,7 @@ Some skills call others. Install the ones they need too:
 git clone https://github.com/23Chromosomes/tstack
 cp -R tstack/skills/* ~/.claude/skills/   # Claude Code
 cp -R tstack/skills/* ~/.codex/skills/    # Codex
-cp -R tstack/skills/* ~/.gemini/config/skills/   # Antigravity (app and CLI)
+cp -R tstack/skills/* ~/.gemini/config/skills/   # Antigravity
 ```
 
 ## Requirements
